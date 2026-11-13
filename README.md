@@ -1,5 +1,0 @@
-# Eaglercraftcoder.github.io
-
-
-
-hi!
